@@ -23,43 +23,21 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science & Engineering graduate (Class of 2026) from VIT Chennai, specialising in Cyber Physical Systems.
-- 💻 Software Developer with experience building full-stack applications, business automation systems, API integrations and AI-powered workflows.
-- 🌷 Worked with **Rose Charms DMCC**, developing internal software solutions for a multi-brand flower business across Dubai.
-- 🚀 Interested in AI agents, intelligent automation, SaaS products, system integrations and scalable backend architectures.
+- 💻 Software Developer experienced in full-stack applications, business automation, API integrations and AI-powered workflows.
+- 🌷 Worked with **Rose Charms DMCC**, developing internal software solutions for a multi-brand flower business in Dubai.
+- 🤖 Interested in AI agents, intelligent automation, SaaS products, system integrations and scalable backend architectures.
 - 📍 Based in Dubai, UAE.
 - ⚡ Fast learner who enjoys understanding unfamiliar technologies, solving practical problems and turning concepts into working implementations.
 
 I enjoy working at the intersection of **software engineering, AI and business operations**.
 
-Rather than building applications just for demonstration, I focus on solving actual operational challenges — from automating marketplace orders and analysing sales performance to building customer-facing e-commerce platforms and AI-assisted business workflows.
+My focus is on building software that solves actual business problems — from automating marketplace orders and analysing sales performance to developing AI-powered customer workflows and internal management systems.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛍️ 1. Svetlana Flowers — Full-Stack E-Commerce Platform
-
-**Tech Stack:** Next.js • TypeScript • React • Tailwind CSS • Supabase • Stripe • Zustand
-
-Developed a full-stack e-commerce platform for a live flower retail brand, focusing on product discovery, customer experience, catalogue management and online ordering.
-
-**Key Features & Implementations**
-
-- Built the storefront using Next.js App Router, TypeScript and Tailwind CSS.
-- Integrated the Udora supplier API to import and manage a catalogue of **1,355+ products across two shops**.
-- Implemented product catalogue browsing, category navigation, product detail pages and live search suggestions.
-- Developed shopping cart functionality and checkout workflows using Zustand for state management.
-- Integrated Stripe payment flows.
-- Implemented delivery-location selection and customer-facing storefront functionality.
-- Developed administrative authentication and product management foundations.
-- Added multilingual interface support for English, Arabic and Russian.
-- Worked through real-world production issues involving Next.js asynchronous route parameters, Supabase key migrations and React component re-rendering.
-
-**Focus:** Full-stack development, third-party API integration, e-commerce architecture and customer experience.
-
----
-
-### 🌹 2. Udora / Flowwow — Multi-Brand Order Management & Catalog Automation Suite
+### 🌹 1. Udora / Flowwow — Multi-Brand Order Management & Catalog Automation Suite
 
 **Tech Stack:** Python • FastAPI • JavaScript • HTML/CSS • REST APIs • HTTPX • Udora Seller API
 
@@ -85,12 +63,13 @@ The objective was to reduce repetitive manual work, centralise marketplace infor
 - Worked on bulk catalogue operations, product information management and discount-related logic.
 - Designed an 18-slot merchandising rotation framework with slot types such as hero, seasonal, occasion, AOV, new and anchor.
 - Incorporated weekly rotation logic to support catalogue merchandising and product visibility management.
+- Prepared structured API feedback for the Udora platform team based on integration and operational requirements.
 
 **Focus:** Business process automation, marketplace API integrations, asynchronous programming and operational software.
 
 ---
 
-### 📊 3. Udora Sales Intelligence Dashboard
+### 📊 2. Udora Sales Intelligence Dashboard
 
 **Tech Stack:** Python • Streamlit • Pandas • Excel Data Processing • Data Analytics
 
@@ -121,9 +100,9 @@ Worked with marketplace sales records containing:
 
 ---
 
-### 🤖 4. WhatsApp AI Shopping Assistant & Customer Automation
+### 🤖 3. WhatsApp AI Shopping Assistant & Customer Automation
 
-**Tech Stack:** n8n • WhatsApp Business Cloud API • Google Gemini • Supabase • PostgreSQL • Google Sheets • Webhooks
+**Tech Stack:** n8n • WhatsApp Business Cloud API • Google Gemini 2.0 Flash • Supabase • PostgreSQL • Google Sheets • Webhooks
 
 Worked on AI-powered customer interaction and conversational commerce workflows for flower retail businesses.
 
@@ -133,17 +112,18 @@ The objective was to create an intelligent shopping assistant that could underst
 
 - Developed and iterated on automated WhatsApp workflows using n8n.
 - Integrated WhatsApp Business Cloud API for customer messaging and webhook-based communication.
-- Experimented with LLM-powered conversational workflows using Google Gemini.
+- Integrated Google Gemini for LLM-powered conversational workflows.
 - Designed catalogue-grounded product discovery and recommendation flows using approved product names, descriptions and pricing.
 - Worked on connecting customer conversations with structured business information through Google Sheets and Supabase.
 - Explored conversation-state handling and automated customer interaction workflows.
 - Worked with Meta's built-in WhatsApp AI capabilities and business catalogue-based responses.
+- Iterated on workflow logic to improve customer interactions and automate repetitive communication processes.
 
 **Focus:** AI agents, conversational interfaces, workflow automation and API integration.
 
 ---
 
-### 🏢 5. Multi-Brand CRM & Customer Feedback Management
+### 🏢 4. Multi-Brand CRM & Customer Feedback Management
 
 **Tech Stack:** Next.js • TypeScript • Supabase • PostgreSQL • React
 
@@ -174,7 +154,7 @@ Developed a CRM foundation for centralising customer feedback and complaint reco
 ### 🏍️ United Bikers — Community Platform
 
 - Built a full-stack React web application for motorcycle enthusiasts.
-- Developed a platform concept for riders to interact, connect and organise biking trips.
+- Developed a platform for riders to interact, connect and organise biking trips.
 - Focused on community interaction and trip-planning functionality.
 
 ### 🏥 Health-Plus & MediSense
