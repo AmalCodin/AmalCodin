@@ -199,14 +199,12 @@ Supabase • PostgreSQL • Google Sheets • Cloudflare Workers • Cloudflare 
 ### AI & Automation
 
 - AI Agent Development
-- LLM API Integration
 - Google Gemini
 - Prompt Engineering and Instruction Design
 - n8n Workflow Automation
 - WhatsApp Business Cloud API
 - AI-Powered Product Recommendations
 - Catalogue-Grounded AI Responses
-- MCP Concepts and Integrations
 
 ### Developer Tools
 
