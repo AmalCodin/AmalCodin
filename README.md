@@ -1,22 +1,22 @@
 # Hi, I'm Amal Shaji 👋
 
-\<h3 align="center">Full Stack Developer • AI Automation Engineer • Business Systems Developer\</h3>
+<h3 align="center">Full Stack Developer • AI Automation Engineer • Business Systems Developer</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=950&lines=Building+Full-Stack+Applications+with+Next.js+%26+Supabase;Automating+Multi-Brand+Business+Operations;Integrating+APIs%2C+Webhooks+%26+AI+Agents;Building+Intelligent+Dashboards+%26+Internal+Tools;Turning+Business+Problems+into+Software+Solutions](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=950\&lines=Building+Full-Stack+Applications+with+Next.js+%26+Supabase;Automating+Multi-Brand+Business+Operations;Integrating+APIs%2C+Webhooks+%26+AI+Agents;Building+Intelligent+Dashboards+%26+Internal+Tools;Turning+Business+Problems+into+Software+Solutions)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=950&lines=Building+Full-Stack+Applications+with+Next.js+%26+Supabase;Automating+Multi-Brand+Business+Operations;Integrating+APIs%2C+Webhooks+%26+AI+Agents;Building+Intelligent+Dashboards+%26+Internal+Tools;Turning+Business+Problems+into+Software+Solutions" alt="Typing animation" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/amalcodin](https://github.com/amalcodin)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=amalcodin&style=for-the-badge&color=38BDF8](https://komarev.com/ghpvc/?username=amalcodin\&style=for-the-badge\&color=38BDF8)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/amalcodin?tab=followers](https://github.com/amalcodin?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/amalcodin?style=for-the-badge&color=38BDF8](https://img.shields.io/github/followers/amalcodin?style=for-the-badge\&color=38BDF8)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/amalcodin](https://github.com/amalcodin)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/amalcodin?style=for-the-badge&color=38BDF8](https://img.shields.io/github/stars/amalcodin?style=for-the-badge\&color=38BDF8)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/amalcodin">
+    <img src="https://komarev.com/ghpvc/?username=amalcodin&style=for-the-badge&color=38BDF8" alt="Profile views" />
+  </a>
+  <a href="https://github.com/amalcodin?tab=followers">
+    <img src="https://img.shields.io/github/followers/amalcodin?style=for-the-badge&color=38BDF8" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/amalcodin">
+    <img src="https://img.shields.io/github/stars/amalcodin?style=for-the-badge&color=38BDF8" alt="GitHub stars" />
+  </a>
+</p>
 
 ---
 
@@ -168,31 +168,31 @@ Developed a CRM foundation for centralising customer feedback and complaint reco
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,html,css,sql](https://skillicons.dev/icons?i=python,javascript,typescript,html,css,sql)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,sql" alt="Programming languages" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,tailwind](https://skillicons.dev/icons?i=nextjs,react,tailwind)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Frontend technologies" />
+</p>
 
 Next.js • React • TypeScript • JavaScript • Tailwind CSS • Zustand • Responsive UI Development
 
 ### Backend & APIs
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,nodejs](https://skillicons.dev/icons?i=python,fastapi,flask,nodejs)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs" alt="Backend technologies" />
+</p>
 
 Python • FastAPI • Flask • REST APIs • Webhooks • OAuth 2.0 • Bearer Token Authentication • JSON • Asynchronous HTTP Requests
 
 ### Databases & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,git,github](https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,git,github)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,git,github" alt="Database and infrastructure technologies" />
+</p>
 
 Supabase • PostgreSQL • Google Sheets • Cloudflare Workers • Cloudflare Pages • Streamlit Community Cloud
 
@@ -216,29 +216,42 @@ Postman • Git • GitHub • VS Code • Stripe API • Udora Seller API • E
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=amalcodin&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=amalcodin\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
-&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=amalcodin&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=amalcodin\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amalcodin&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=amalcodin&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="42%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amalcodin&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amalcodin\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalcodin&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=amalcodin&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=amalcodin\&theme=tokyo-night\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amalcodin&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+</p>
 
 ---
 
 ## 🌐 Let's Connect
 
-\<p align="center">   \<a href="mailto\:amalshaji663\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/amal-shaji-3117231a7](https://linkedin.com/in/amal-shaji-3117231a7)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/amalcodin](https://github.com/amalcodin)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://instagram.com/amal_x.sh](https://instagram.com/amal_x.sh)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="mailto:amalshaji663@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://linkedin.com/in/amal-shaji-3117231a7">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/amalcodin">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/amal_x.sh">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"First understand the problem. Then engineer the solution. Finally, automate it."\</i>
-\</p>
+<p align="center">
+  <i>"First understand the problem. Then engineer the solution. Finally, automate it."</i>
+</p>
 
-\<p align="center">⭐ Thanks for visiting my profile!\</p>
+<p align="center">⭐ Thanks for visiting my profile!</p>
